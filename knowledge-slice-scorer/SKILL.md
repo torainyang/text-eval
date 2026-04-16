@@ -1,4 +1,4 @@
-﻿---
+---
 name: knowledge-slice-scorer
 description: >-
   对管理知识切片（Knowledge Chunks）的质量进行系统化评分。当用户提供清洗稿和

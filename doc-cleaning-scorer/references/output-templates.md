@@ -1,4 +1,4 @@
-﻿# 输出格式模板 (Output Templates)
+# 输出格式模板 (Output Templates)
 
 评分完成后，同时输出 JSON 结构化数据和 Markdown 可读报告。
 

@@ -1,4 +1,4 @@
-﻿---
+---
 name: doc-cleaning-scorer
 description: >-
   对访谈/速记文稿的清洗质量进行系统化评分。当用户提供原文和清洗稿（或语雀链接），

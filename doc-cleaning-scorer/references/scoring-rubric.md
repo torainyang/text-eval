@@ -1,4 +1,4 @@
-﻿# 文档清洗评分标准 (Scoring Rubric)
+# 文档清洗评分标准 (Scoring Rubric)
 
 ## 评分体系总览
 

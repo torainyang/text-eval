@@ -1,4 +1,4 @@
-﻿# 内容类型权重微调 (Content Type Weight Adjustments)
+# 内容类型权重微调 (Content Type Weight Adjustments)
 
 不同来源的内容，切片评分的侧重点不同。根据原始内容类型自动微调权重。
 

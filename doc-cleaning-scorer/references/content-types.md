@@ -1,4 +1,4 @@
-﻿# 内容类型权重微调 (Content Type Weight Adjustments)
+# 内容类型权重微调 (Content Type Weight Adjustments)
 
 不同类型的访谈/速记内容，各评分维度的重要性不同。根据内容类型自动微调权重。
 
