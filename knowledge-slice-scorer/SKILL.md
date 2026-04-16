@@ -1,6 +1,7 @@
 ﻿---
 name: knowledge-slice-scorer
-description: 对管理知识切片（Knowledge Chunks）的质量进行系统化评分。当用户提供清洗稿和
+description: >-
+  对管理知识切片（Knowledge Chunks）的质量进行系统化评分。当用户提供清洗稿和
   对应的知识切片输出（JSON格式），需要评估切片质量、打分、给出改进建议时使用。
   触发词包括但不限于：切片评分、切片质量、评估切片、知识切片打分、chunk评分、
   切片得分、检查切片质量。也适用于用户说"帮我看看这些切片切得怎么样"、
